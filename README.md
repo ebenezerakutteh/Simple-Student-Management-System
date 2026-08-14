@@ -72,7 +72,7 @@ Possible improvements include:
 
 ## Author
 
-The Night Owl
+Ebenezer Akutteh
 
 ---
 
