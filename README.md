@@ -28,7 +28,7 @@ statements, and exception handling.
 - Loops
 - Classes and objects
 - Exception handling
-- Modules
+  
 
 ## Project Structure
 
